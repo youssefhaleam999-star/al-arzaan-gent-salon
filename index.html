@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Al Arzaan Gents Salon | Premium Grooming AED 15</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&amp;family=Metropolis:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-fixed-dim": "#b9c7e4",
+                    "on-surface": "#0d1c2e",
+                    "primary-fixed": "#d6e3ff",
+                    "on-background": "#0d1c2e",
+                    "surface-container-high": "#dce9ff",
+                    "secondary-container": "#00eefc",
+                    "on-tertiary-container": "#818486",
+                    "surface": "#f8f9ff",
+                    "error": "#ba1a1a",
+                    "inverse-surface": "#233144",
+                    "tertiary": "#000000",
+                    "surface-bright": "#f8f9ff",
+                    "surface-container": "#e6eeff",
+                    "background": "#f8f9ff",
+                    "primary-container": "#0d1c32",
+                    "on-tertiary-fixed": "#191c1e",
+                    "on-secondary-container": "#00686f",
+                    "on-error": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-fixed": "#e0e3e5",
+                    "error-container": "#ffdad6",
+                    "surface-dim": "#ccdbf3",
+                    "surface-container-highest": "#d5e3fc",
+                    "on-secondary": "#ffffff",
+                    "primary": "#000000",
+                    "on-surface-variant": "#44474d",
+                    "outline-variant": "#c5c6cd",
+                    "secondary-fixed": "#7df4ff",
+                    "inverse-primary": "#b9c7e4",
+                    "surface-variant": "#d5e3fc",
+                    "on-tertiary-fixed-variant": "#444749",
+                    "on-primary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "outline": "#75777e",
+                    "inverse-on-surface": "#eaf1ff",
+                    "tertiary-container": "#191c1e",
+                    "on-secondary-fixed-variant": "#004f54",
+                    "tertiary-fixed-dim": "#c4c7c9",
+                    "on-primary-fixed": "#0d1c32",
+                    "secondary-fixed-dim": "#00dbe9",
+                    "on-primary-container": "#76849f",
+                    "surface-container-low": "#eff4ff",
+                    "on-secondary-fixed": "#002022",
+                    "on-primary-fixed-variant": "#39475f",
+                    "surface-tint": "#515f78",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary": "#006970"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "section-gap": "80px",
+                    "gutter": "24px",
+                    "base": "8px",
+                    "container-max": "1200px",
+                    "margin-mobile": "16px"
+            },
+            "fontFamily": {
+                    "body-md": ["Metropolis"],
+                    "headline-lg-mobile": ["Montserrat"],
+                    "headline-lg": ["Montserrat"],
+                    "body-lg": ["Metropolis"],
+                    "label-bold": ["Metropolis"],
+                    "headline-md": ["Montserrat"],
+                    "display-lg": ["Montserrat"]
+            },
+            "fontSize": {
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "700"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "label-bold": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-nav {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .neon-glow {
+            box-shadow: 0 0 15px rgba(0, 238, 252, 0.15);
+        }
+        .neon-border-hover:hover {
+            border-bottom: 2px solid #00eefc;
+        }
+        .dotted-leader {
+            border-bottom: 1px dotted #75777e;
+            flex-grow: 1;
+            margin: 0 8px;
+            margin-bottom: 5px;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-secondary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 left-0 w-full z-50 bg-surface/80 backdrop-blur-xl border-b border-outline-variant/30 shadow-sm">
+<div class="max-w-container-max mx-auto px-gutter py-4 flex justify-between items-center">
+<span class="font-headline-md text-headline-md font-bold text-on-surface">Al Arzaan Gents Salon</span>
+<div class="hidden md:flex items-center gap-8"><a class="text-on-surface-variant hover:text-secondary transition-colors font-body-md text-body-md" href="#why-us">Why Us</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors font-body-md text-body-md" href="#pricing">Services</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors font-body-md text-body-md" href="#location">Location</a></div>
+<!-- Mobile Menu Icon (Placeholder for functionality) -->
+<div class="md:hidden">
+<span class="material-symbols-outlined text-on-surface">menu</span>
+</div>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="relative pt-32 pb-20 md:pt-48 md:pb-32 overflow-hidden">
+<div class="max-w-container-max mx-auto px-gutter grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+<div class="z-10">
+<span class="inline-block px-3 py-1 mb-6 border-l-4 border-secondary-container bg-secondary-container/10 text-secondary font-label-bold text-label-bold uppercase tracking-wider">Dubai Investment Park 1</span>
+<h1 class="font-display-lg text-display-lg text-on-surface mb-6 leading-tight">
+<p class="p1"><b>Al Arzaan Gents Salon – Premium Grooming for You</b></p><br/></h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-lg">
+                    Experience the precision of master barbers in a modern, clinical environment. Visit us at DIP 1 for the best haircut in Dubai.
+                </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<a class="flex items-center justify-center gap-2 bg-primary-container text-on-primary px-8 py-4 font-label-bold text-label-bold rounded-lg hover:border-b-2 hover:border-secondary-container transition-all text-center" href="tel:0501256305">Call to Book: 0501256305</a>
+<a class="flex items-center justify-center gap-2 border border-secondary-container text-secondary px-8 py-4 font-label-bold text-label-bold rounded-lg hover:bg-secondary-container/5 transition-all text-center" href="#services">
+                        View Services
+                    </a>
+</div>
+</div>
+<div class="relative">
+<div class="aspect-[4/5] rounded-xl overflow-hidden border border-outline-variant/30 neon-glow">
+<img class="w-full h-full object-cover" data-alt="A professional close-up of a master barber meticulously detailing a modern fade haircut in a high-end salon. The scene is bathed in cool, clinical white lighting with sharp neon blue reflections on metallic barber tools. The atmosphere is upscale and professional, capturing the precision and high-tech energy of a luxury Dubai grooming lounge." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA80z9xAppZlMEL-8NJkBiJ9HIlys1-ooc2FlyHABApvs1ZMrG-PS52FGNdHKP5KhiS8G6GDdgNboc_WGgQfusKGOqxWu0ABOscMIaP374lFIpmuxV1AIAfkja8olzXU36EvSX1VWdOaxskt0ItWx9KfRGng8_rb724tFo7ZGrSQ7ysvxFbCPq3_W0DiMNd9gz7cd3DUCPwo1QFkM_QGu-CReUSlErXNPgO2JN-SXkkHDBJBBrDh3DZq2pQ25Bs3a-xVHF2BNwK8Jk"/>
+</div>
+<!-- Floating Price Badge -->
+<div class="absolute -bottom-6 -left-6 bg-primary-container text-on-primary p-6 rounded-lg shadow-xl border-t-4 border-secondary-container">
+<p class="text-label-bold font-label-bold text-secondary-container mb-1">STARTING FROM</p>
+<p class="text-headline-lg font-headline-lg">AED 15</p>
+</div>
+</div>
+</div>
+<!-- Abstract Decorative Glow -->
+<div class="absolute top-0 right-0 w-1/3 h-full bg-secondary-container/5 blur-[120px] -z-10 rounded-full"></div>
+</section>
+<!-- Why Choose Us (Bento Style) -->
+<section class="py-section-gap bg-surface-container-low" id="why-us">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-4">Why Choose Us</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mx-auto">Precision, hygiene, and modern style meet at Al Arzaan Gents Salon.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="bg-surface p-8 rounded-xl border border-outline-variant/30 flex flex-col gap-4 group hover:border-secondary-container transition-all">
+<div class="w-12 h-12 bg-secondary-container/10 flex items-center justify-center rounded-lg text-secondary">
+<span class="material-symbols-outlined">content_cut</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Professional Staff</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Our master barbers bring years of experience in classic and contemporary styles.</p>
+</div>
+<div class="bg-surface p-8 rounded-xl border border-outline-variant/30 flex flex-col gap-4 group hover:border-secondary-container transition-all">
+<div class="w-12 h-12 bg-secondary-container/10 flex items-center justify-center rounded-lg text-secondary">
+<span class="material-symbols-outlined">health_and_safety</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Modern Facility</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">A clean, clinical environment with professional-grade tools and lighting.</p>
+</div>
+<div class="bg-surface p-8 rounded-xl border border-outline-variant/30 flex flex-col gap-4 group hover:border-secondary-container transition-all">
+<div class="w-12 h-12 bg-secondary-container/10 flex items-center justify-center rounded-lg text-secondary">
+<span class="material-symbols-outlined">payments</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Unbeatable Value</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Premium services starting at just AED 15, offering the best quality-to-price ratio.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Services & Pricing -->
+<section class="py-section-gap" id="pricing">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start"><div class="lg:col-span-2">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-8">Service Menu</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-10">
+<!-- Hair Care -->
+<div>
+<h3 class="font-headline-md text-headline-md text-secondary mb-6 border-b border-secondary/20 pb-2">Hair Care</h3>
+<div class="space-y-4">
+<div class="flex items-end"><span class="text-on-primary-container font-medium">Hair Cutting</span><div class="dotted-leader"></div><span class="text-secondary font-bold">15 AED</span></div>
+<div class="flex items-end"><span class="text-on-primary-container font-medium">Kids Hair Cutting</span><div class="dotted-leader"></div><span class="text-secondary font-bold">15 AED</span></div>
+<div class="flex items-end"><span class="text-on-primary-container font-medium">Head Massage Oil</span><div class="dotted-leader"></div><span class="text-secondary font-bold">10/20 AED</span></div>
+<div class="flex items-end"><span class="text-on-primary-container font-medium">Hair Color</span><div class="dotted-leader"></div><span class="text-secondary font-bold">30 AED</span></div>
+<div class="flex items-end"><span class="text-on-primary-container font-medium">Hair Color Garnier</span><div class="dotted-leader"></div><span class="text-secondary font-bold">40 AED</span></div>
+<div class="flex items-end"><span class="text-on-primary-container font-medium">Hair Color Bigen</span><div class="dotted-leader"></div><span class="text-secondary font-bold">40 AED</span></div>
+<div class="flex items-end"><span class="text-on-primary-container font-medium">Hair Straightening Normal</span><div class="dotted-leader"></div><span class="text-secondary font-bold">40 AED</span></div>
+<div class="flex items-end"><span class="text-on-primary-container font-medium">Hair Rebounding</span><div class="dotted-leader"></div><span class="text-secondary font-bold">150 AED</span></div>
+<div class="flex items-end"><span class="text-on-primary-container font-medium">Keratin Treatment</span><div class="dotted-leader"></div><span class="text-secondary font-bold">150/200 AED</span></div>
+</div>
+</div>
+<!-- Face & Shaving -->
+<div>
+<h3 class="font-headline-md text-headline-md text-secondary mb-6 border-b border-secondary/20 pb-2">Face &amp; Shaving</h3>
+<div class="space-y-4">
+<div class="flex items-end"><span class="text-on-primary-container font-medium">Clean Shave</span><div class="dotted-leader"></div><span class="text-secondary font-bold">15 AED</span></div>
+<div class="flex items-end"><span class="text-on-primary-container font-medium">Beard Trimming Setting</span><div class="dotted-leader"></div><span class="text-secondary font-bold">20 AED</span></div>
+<div class="flex items-end"><span class="text-on-primary-container font-medium">Beard Color</span><div class="dotted-leader"></div><span class="text-secondary font-bold">20/30 AED</span></div>
+<div class="flex items-end"><span class="text-on-primary-container font-medium">Face Scrub</span><div class="dotted-leader"></div><span class="text-secondary font-bold">20 AED</span></div>
+<div class="flex items-end"><span class="text-on-primary-container font-medium">Face Massage</span><div class="dotted-leader"></div><span class="text-secondary font-bold">20 AED</span></div>
+<div class="flex items-end"><span class="text-on-primary-container font-medium">Threading</span><div class="dotted-leader"></div><span class="text-secondary font-bold">10 AED</span></div>
+<div class="flex items-end"><span class="text-on-primary-container font-medium">Nose Strips</span><div class="dotted-leader"></div><span class="text-secondary font-bold">5 AED</span></div>
+<div class="flex items-end"><span class="text-on-primary-container font-medium">Face Wash</span><div class="dotted-leader"></div><span class="text-secondary font-bold">10 AED</span></div>
+</div>
+</div>
+<!-- Treatments & Spa -->
+<div>
+<h3 class="font-headline-md text-headline-md text-secondary mb-6 border-b border-secondary/20 pb-2">Treatments &amp; Spa</h3>
+<div class="space-y-4">
+<div class="flex items-end"><span class="text-on-primary-container font-medium">Dandruff Treatment</span><div class="dotted-leader"></div><span class="text-secondary font-bold">30 AED</span></div>
+<div class="flex items-end"><span class="text-on-primary-container font-medium">Fruit Facial</span><div class="dotted-leader"></div><span class="text-secondary font-bold">40 AED</span></div>
+<div class="flex items-end"><span class="text-on-primary-container font-medium">Diamond Facial</span><div class="dotted-leader"></div><span class="text-secondary font-bold">50 AED</span></div>
+<div class="flex items-end"><span class="text-on-primary-container font-medium">Golden Facial</span><div class="dotted-leader"></div><span class="text-secondary font-bold">60 AED</span></div>
+<div class="flex items-end"><span class="text-on-primary-container font-medium">Olive Bleach</span><div class="dotted-leader"></div><span class="text-secondary font-bold">50 AED</span></div>
+<div class="flex items-end"><span class="text-on-primary-container font-medium">Golden Bleach</span><div class="dotted-leader"></div><span class="text-secondary font-bold">70 AED</span></div>
+<div class="flex items-end"><span class="text-on-primary-container font-medium">Hair Spa</span><div class="dotted-leader"></div><span class="text-secondary font-bold">50 AED</span></div>
+<div class="flex items-end"><span class="text-on-primary-container font-medium">Manicure</span><div class="dotted-leader"></div><span class="text-secondary font-bold">30 AED</span></div>
+<div class="flex items-end"><span class="text-on-primary-container font-medium">Pedicure</span><div class="dotted-leader"></div><span class="text-secondary font-bold">50 AED</span></div>
+<div class="flex items-end"><span class="text-on-primary-container font-medium">Sara D Tan Cleaning</span><div class="dotted-leader"></div><span class="text-secondary font-bold">50 AED</span></div>
+</div>
+</div>
+<!-- Packages -->
+<div>
+<h3 class="font-headline-md text-headline-md text-secondary mb-6 border-b border-secondary/20 pb-2">Special Packages</h3>
+<div class="space-y-4">
+<div class="p-4 bg-surface-container rounded-lg border border-outline-variant/30">
+<p class="font-bold text-on-surface">Package 1 — 50 AED</p>
+<p class="text-sm text-on-surface-variant">Hair Cut, Beard Setting, Facial</p>
+</div>
+<div class="p-4 bg-surface-container rounded-lg border border-outline-variant/30">
+<p class="font-bold text-on-surface">Package 2 — 60 AED</p>
+<p class="text-sm text-on-surface-variant">Hair Cut, Beard Setting, Hair Color</p>
+</div>
+<div class="p-4 bg-surface-container rounded-lg border border-outline-variant/30">
+<p class="font-bold text-on-surface">Package 3 — 80 AED</p>
+<p class="text-sm text-on-surface-variant">Hair Wash, Hair Cut, Beard Setting, Head Massage</p>
+</div>
+<div class="p-4 bg-surface-container rounded-lg border border-outline-variant/30">
+<p class="font-bold text-on-surface">Package 4 — 100 AED</p>
+<p class="text-sm text-on-surface-variant">Waxing Full, Sara D Tan Cleaning, Hair Cut, Beard Setting</p>
+</div>
+<div class="p-4 bg-surface-container rounded-lg border border-outline-variant/30">
+<p class="font-bold text-on-surface">Package 5 — 140 AED</p>
+<p class="text-sm text-on-surface-variant">Olive Bleach, Fruit Facial, Head Wash, Hair Cut, Beard Setting, Gold Bleach, Golden Facial, Head Massage, Head Wash Conditioner</p>
+</div>
+</div>
+</div>
+</div>
+</div></div>
+</div>
+</section>
+<!-- Shop Gallery -->
+<section class="py-section-gap bg-on-surface">
+<div class="max-w-container-max mx-auto px-gutter text-center">
+<h2 class="font-headline-lg text-headline-lg text-surface mb-12">Our Salon</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="group relative overflow-hidden rounded-xl border border-primary-fixed-dim/20">
+<img alt="Interior Shot 1" class="w-full aspect-video object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida/ADBb0ui6ljEG-3OPVr4VEdnGOe0welsygOAnLlLWeDQtgtBVH4rxiyUp2-I9jxSPwpirRIgA7mn2ZEuUXt22i0ErDIrdj9TvToiH_CtfTzBqRrYBwfwmYQZWhHAQBFdZiUvSKcuSpj0eDvjMFJegp3bCVWqqnRgZoSklQicJ_OpP4dGsTPqZFko7jwWhqt_e7PokYqQFqVY-7GBDRjilzRnyAmpmAroqZauSfQUX1i0kEup7Ob7Mo-wGS3mOeWmoIASIqNrYM2E8V1zF6Q"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+<p class="text-surface font-body-md">Spacious &amp; Modern Workstations</p>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-xl border border-primary-fixed-dim/20">
+<img alt="Interior Shot 2" class="w-full aspect-video object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida/ADBb0ujMf4XJ3OzQHlSoIWfIKgqucoyNlpHQAYpqgUOsWAmgsil2S1wGBKt-nzJMu3Gu9EY5zL1KhUNkTLDZlnuis4mtQKT3f3F16kXxkTUk87fGoCQfjPSC7jrgFXskyFjLqib_uvKyEres1C2V88OCZUHXQbv9-XPQ7imN1e0ZuwcgJj4Lq-Ah0cyIdGPwWLnj6LNk53JjppVFrlaLk6dYLrQcdyTlh_Hm8zP33RojMlGdWcrEpZCLXxHK_f6kiOtAzMyhkGUvFzzq"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+<p class="text-surface font-body-md">Ambient Lighting &amp; Professional Ambiance</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Location Section -->
+<section class="py-section-gap" id="location">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="flex flex-col md:flex-row gap-12 items-center">
+<div class="w-full md:w-1/2">
+<div class="bg-surface-container-high p-8 rounded-xl border border-outline-variant/30">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-6">Find Us</h2>
+<div class="space-y-6">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary">location_on</span>
+<div>
+<p class="font-label-bold text-label-bold text-on-surface">Address</p>
+<p class="text-on-surface-variant">Uniestate Mansion, DIP 1, Dubai, UAE</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary">schedule</span>
+<div>
+<p class="font-label-bold text-label-bold text-on-surface">Opening Hours</p>
+<p class="text-on-surface-variant">7:00 AM - 12:00 PM Daily</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary">call</span>
+<div>
+<p class="font-label-bold text-label-bold text-on-surface">Phone</p>
+<p class="text-on-surface-variant">050 125 6305</p>
+</div>
+</div>
+<div class="pt-6 border-t border-outline-variant/30 mt-6 flex flex-col items-start gap-3">
+<p class="font-label-bold text-label-bold text-on-surface">Scan for Location</p>
+<div class="w-32 h-32 bg-white p-2 rounded-lg shadow-sm border border-outline-variant/30">
+<img alt="Location QR Code" class="w-full h-full object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0ujFsEf7ig6oiqM8QdQzDkwbtEXGUkT-Avezoun4kndMdqYDhXtndnF3mCZI4ZUCb8WDddKb7yE9ofiDv_ECNsxJTqW5jzLm12PKkWqzO695z4RF6ZdTbKRLa1sD_Lv2nqWVUeNCvC95OwWqAYBKq01N9mU4qhQRTJl5268Y-CsA4woz1XrHRRtBWwzP0jm96gBZxlui227CUnHkZ02xQAGjyJVi3p3QW5D9Nd0n0NsVng2K8amZOjynhwqFHgdJYC0Q6iILMESD"/>
+</div>
+</div></div>
+<a class="mt-10 inline-flex items-center gap-2 text-secondary font-label-bold text-label-bold group" href="https://www.google.com/maps/place/Al+Arzaan+Gents+Salon/@25.0044457,55.1662634,17z/data=!3m1!4b1!4m6!3m5!1s0x3e5f433da8bcb1dd:0x8d4b9ee1191ae825!8m2!3d25.0044409!4d55.1688383!16s%2Fg%2F11nghrbwfx?entry=ttu&amp;g_ep=EgoyMDI2MDUwNi4wIKXMDSoASAFQAw%3D%3D" target="_blank">
+                            Get Directions
+                            <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+<div class="w-full md:w-1/2 h-[400px] rounded-xl overflow-hidden grayscale contrast-125 border border-outline-variant/30">
+<img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0uhe46X4KR8u_cL8L7NkoUArZ__rW6bcom-iorujX2ePd16L4tSqpjSzJjoHL1PaOp4zqheNbN3-b-cdu3XERSkAW10C8m7U2nf7iy63oc8HY_2_qVKyM7Jxt2v2KrcPud7pDLHrvREUkChRWNmUXhkoJkZqxrtTOSDJ1OQpI844APvc_s8onW1_YhFBiZlLK8DbAj6DNX3ncNA5JXlYACP4defkcZifd74z3IONcLcCQ_g-cQ8K3UFeovU7l_W1KDScEpEK5dd1"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-on-surface dark:bg-tertiary-container w-full py-section-gap px-gutter flex flex-col md:flex-row justify-between items-start gap-8 border-t border-outline-variant/10">
+<div class="flex flex-col gap-4">
+<span class="font-headline-md text-headline-md text-primary-fixed">Al Arzaan Gents Salon</span>
+<p class="text-primary-fixed-dim/80 font-body-md text-body-md">Precision grooming for the modern gentleman.</p>
+<p class="text-surface-bright/60 text-body-md mt-4">© 2024 Al Arzaan Gents Salon. All rights reserved.</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-12">
+<div class="flex flex-col gap-3">
+<span class="text-secondary-fixed font-bold text-body-md">Contact</span>
+<a class="text-primary-fixed-dim/80 hover:text-secondary-fixed transition-colors text-body-md" href="tel:0501256305">0501256305</a>
+</div>
+<div class="flex flex-col gap-3">
+<span class="text-secondary-fixed font-bold text-body-md">Location</span>
+<span class="text-primary-fixed-dim/80 text-body-md">Uniestate Mansion, DIP 1, Dubai</span>
+</div>
+<div class="flex flex-col gap-3">
+<span class="text-secondary-fixed font-bold text-body-md">Hours</span>
+<span class="text-primary-fixed-dim/80 text-body-md">7am - 12pm Daily</span>
+</div>
+</div>
+</footer>
+<!-- FAB for quick booking -->
+<a class="fixed bottom-8 right-8 bg-secondary-container text-on-secondary-container w-14 h-14 rounded-full flex items-center justify-center shadow-2xl neon-glow md:hidden z-40 transition-transform active:scale-90" href="tel:0501256305">
+<span class="material-symbols-outlined">call</span>
+</a>
+</body></html>
